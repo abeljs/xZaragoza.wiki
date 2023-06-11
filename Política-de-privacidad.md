@@ -1,0 +1,1 @@
+Esta aplicación no recoge ni procesa datos personales
